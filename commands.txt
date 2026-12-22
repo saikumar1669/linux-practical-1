@@ -1,0 +1,35 @@
+    1  python --version
+    2  python3 --version
+    3  gcc --version
+    4  git --version
+    5  go --version
+    6  go -- version
+    7  irb --version
+    8  man ls
+    9  pwd
+   10  ls
+   11  cd ~
+   12  mkdir lab1
+   13  cd lab1
+   14  pwd
+   15  mkdir docs temp backup
+   16  touch file1.txt file2.txt
+   17  ls
+   18  cat > file1.txt
+   19  seq 1 100 > numbers.txt
+   20  cat file1.txt
+   21  more numbers.txt
+   22  head numbers.txt
+   23  tail -n 5 numbers.txt
+   24  cp file1.txt docs/
+   25  cp file1.txt copy.txt
+   26  mv file2.txt docs/
+   27  mv copy.txt renamed.txt
+   28  ls
+   29  ls docs
+   30  rm renamed.txt
+   31  rmdir temp
+   32  rm -r backup
+   33  ls -R
+   34  cd ~/lab1
+   35  history > commands.txt
